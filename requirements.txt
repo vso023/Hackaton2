@@ -1,0 +1,23 @@
+# ── Core ─────────────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# ── Base de Datos ────────────────────────────────────────
+sqlalchemy==2.0.36
+
+# ── HTTP Client (ERP/CRM connector) ─────────────────────
+httpx==0.28.1
+
+# ── LLM APIs (opcional – activar cuando se configuren keys)
+openai==1.59.4
+anthropic==0.42.0
+
+# ── NLP (activar para pipeline completo con SpaCy) ──────
+# spacy==3.8.4
+# es-core-news-sm (descargar con: python -m spacy download es_core_news_sm)
+# ── Telegram Bot ──────────────────────────────────────
+python-telegram-bot[all]==22.6
+# ── Utilidades ───────────────────────────────────────────
+python-dotenv==1.0.1
